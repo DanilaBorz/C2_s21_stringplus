@@ -594,100 +594,136 @@ END_TEST
 // <------ to_upper
 START_TEST(test_to_upper_1) {
   char dest[] = "SaVuShKa!";
-  ck_assert_str_eq(s21_to_upper(dest), "SAVUSHKA!");
+  char *result = s21_to_upper(dest);
+  ck_assert_str_eq(result, "SAVUSHKA!");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_upper_2) {
   char dest[] = "piu-piu-piu";
-  ck_assert_str_eq(s21_to_upper(dest), "PIU-PIU-PIU");
+  char *result = s21_to_upper(dest);
+  ck_assert_str_eq(result, "PIU-PIU-PIU");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_upper_3) {
   char dest[] = ":< ^-^ >:";
-  ck_assert_str_eq(s21_to_upper(dest), ":< ^-^ >:");
+  char *result = s21_to_upper(dest);
+  ck_assert_str_eq(result, ":< ^-^ >:");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_upper_4) {
   char dest[] = "*_* *_*";
-  ck_assert_str_eq(s21_to_upper(dest), "*_* *_*");
+  char *result = s21_to_upper(dest);
+  ck_assert_str_eq(result, "*_* *_*");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_upper_5) {
   char dest[] = "abcdef";
-  ck_assert_str_eq(s21_to_upper(dest), "ABCDEF");
+  char *result = s21_to_upper(dest);
+  ck_assert_str_eq(result, "ABCDEF");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_upper_6) {
   char dest[] = "anechka";
-  ck_assert_str_eq(s21_to_upper(dest), "ANECHKA");
+  char *result = s21_to_upper(dest);
+  ck_assert_str_eq(result, "ANECHKA");
+  free(result);
 }
 END_TEST
 // <------ to_lower
 START_TEST(test_to_lower_1) {
   char dest[] = "SaVuShKa!";
-  ck_assert_str_eq(s21_to_lower(dest), "savushka!");
+  char *result = s21_to_lower(dest);
+  ck_assert_str_eq(result, "savushka!");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_lower_2) {
   char dest[] = "piu-piu-piu";
-  ck_assert_str_eq(s21_to_lower(dest), "piu-piu-piu");
+  char *result = s21_to_lower(dest);
+  ck_assert_str_eq(result, "piu-piu-piu");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_lower_3) {
   char dest[] = ":< ^-^ >:";
-  ck_assert_str_eq(s21_to_lower(dest), ":< ^-^ >:");
+  char *result = s21_to_lower(dest);
+  ck_assert_str_eq(result, ":< ^-^ >:");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_lower_4) {
   char dest[] = "*_* *_*";
-  ck_assert_str_eq(s21_to_lower(dest), "*_* *_*");
+  char *result = s21_to_lower(dest);
+  ck_assert_str_eq(result, "*_* *_*");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_lower_5) {
   char dest[] = "ABCDEF";
-  ck_assert_str_eq(s21_to_lower(dest), "abcdef");
+  char *result = s21_to_lower(dest);
+  ck_assert_str_eq(result, "abcdef");
+  free(result);
 }
 END_TEST
 START_TEST(test_to_lower_6) {
   char dest[] = "aNeChKa";
-  ck_assert_str_eq(s21_to_lower(dest), "anechka");
+  char *result = s21_to_lower(dest);
+  ck_assert_str_eq(result, "anechka");
+  free(result);
 }
 END_TEST
 // <------ insert
 START_TEST(test_insert_1) {
   char dest[] = "Savka";
   char src[] = "ush";
-  ck_assert_str_eq(s21_insert(dest, src, 3), "Savushka");
+  char *result = s21_insert(dest, src, 3);
+  ck_assert_str_eq(result, "Savushka");
+  free(result);
 }
 END_TEST
 START_TEST(test_insert_2) {
   char dest[] = "Abcdef";
   char src[] = "123";
-  ck_assert_str_eq(s21_insert(dest, src, 1), "A123bcdef");
+  char *result = s21_insert(dest, src, 1);
+  ck_assert_str_eq(result, "A123bcdef");
+  free(result);
 }
 END_TEST
 START_TEST(test_insert_3) {
   char dest[] = "Abcd";
   char src[] = "ef";
-  ck_assert_str_eq(s21_insert(dest, src, 3), "Abcefd");
+  char *result = s21_insert(dest, src, 3);
+  ck_assert_str_eq(result, "Abcefd");
+  free(result);
 }
 END_TEST
 START_TEST(test_insert_4) {
   char dest[] = "I know";
   char src[] = "don't ";
-  ck_assert_str_eq(s21_insert(dest, src, 2), "I don't know");
+  char *result = s21_insert(dest, src, 2);
+  ck_assert_str_eq(result, "I don't know");
+  free(result);
 }
 END_TEST
 START_TEST(test_insert_5) {
   char dest[] = "Some tests";
   char src[] = "normal ";
-  ck_assert_str_eq(s21_insert(dest, src, 5), "Some normal tests");
+  char *result = s21_insert(dest, src, 5);
+  ck_assert_str_eq(result, "Some normal tests");
+  free(result);
 }
 END_TEST
 START_TEST(test_insert_6) {
   char dest[] = "123=36";
   char src[] = "*";
-  ck_assert_str_eq(s21_insert(dest, src, 2), "12*3=36");
+  char *result = s21_insert(dest, src, 2);
+  ck_assert_str_eq(result, "12*3=36");
+  free(result);
 }
 END_TEST
 // <------ strerror

@@ -1,10 +1,10 @@
 #ifndef _S21_SPRINTF_H_
 #define _S21_SPRINTF_H_
 
-#include "s21_string.h"
 #include <math.h>
-#include <stdint.h> 
+#include <stdint.h>
 
+#include "s21_string.h"
 
 #define EIGHT_KB 1024 * 8
 typedef struct {

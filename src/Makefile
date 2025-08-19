@@ -9,7 +9,7 @@ TEST = tests.c
 CC = gcc
 SRCS = $(wildcard s21_*.c)
 OBJS = $(SRCS:.c=.o)
-CFLAGS = -Wall -Werror -Wextra -std=c11 -c
+CFLAGS = -Wall -Werror -Wextra -std=c11 -c -g
 GCOVFLAGS = --coverage
 
 OS := $(shell uname -s)
@@ -34,7 +34,7 @@ $(S21_STRING): $(OBJS)
 	$(CC) $(CFLAGS) $< -o $@
 
 test: $(S21_STRING) $(TEST)
-	$(CC) $(TEST) $(S21_STRING) $(LDFLAGS) -o test.out
+	$(CC) $(TEST) $(S21_STRING) $(LDFLAGS) -g -o test.out
 	./test.out
 	@rm -f test.out *.o
 

@@ -8,6 +8,7 @@
 #include "s21_errno.h"
 #include "s21_error_messages.h"
 #include "s21_sprintf.h"
+#include "s21_sscanf.h"
 
 #define s21_size_t unsigned long long
 #define s21_NULL (void *)0
@@ -38,6 +39,7 @@ char *s21_strstr(const char *haystack, const char *needle);
 char *s21_strtok(char *str, const char *delim);
 
 int s21_sprintf(char *str, const char *format, ...);
+int s21_sscanf(const char *str, const char *format, ...);
 
 // C#
 void *s21_to_upper(const char *str);
