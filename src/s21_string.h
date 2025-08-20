@@ -15,11 +15,11 @@
 
 struct FormatSpec {
   int left_sight;  // выравнивание влево (-)
-  int sign;  // Выводит знак плюс всегда(если положительное).
-  int space;      // добавления пробела
-  int width;      // ширина
-  int precision;  // точность
-  char length;    // размер данных(h или l)
+  int sign;        // Выводит знак плюс всегда(если положительное).
+  int space;       // добавления пробела
+  int width;       // ширина
+  int precision;   // точность
+  char length;     // размер данных(h или l)
 };
 
 void *s21_memchr(const void *str, int c, size_t n);
